@@ -68,7 +68,7 @@ Visit [localhost:8000/api/v2/](http://localhost:8000/api/v2/) to see the running
 
 Each time the `build-db` script is run, it will iterate over each table in the database, wipe it, and rewrite each row using the data found in data/v2/csv.
 
-If you ever need to wipe the database use this command:
+If you ever need to wipe the database, use this command:
 
 ```sh
 make wipe-sqlite-db
